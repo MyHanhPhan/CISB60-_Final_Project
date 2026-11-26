@@ -1,0 +1,17 @@
+# Core data analysis
+numpy
+pandas
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+
+# Deep learning
+tensorflow
+
+# Notebook environment
+jupyter
+ipython
